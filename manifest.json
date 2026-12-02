@@ -1,0 +1,29 @@
+{
+  "name": "Bodega Tony Tony",
+  "short_name": "TonyTony",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "description": "Bodega Tony Tony - Mini Market ¡Siempre fresco y cerca!",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "1408x768",
+      "type": "image/png"
+    }
+  ],
+  "lang": "es-VE"
+}
